@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Benlemlih Group - Conception architecturale, urbanisme et design innovant au Maroc">
+    <title>Benlemlih Group - Cabinet d'Architecture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            position: fixed;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        .logo img {
+            height: 50px;
+        }
+        header nav a {
+            margin: 0 1rem;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        header nav a:hover {
+            color: goldenrod;
+        }
+        .hero {
+            height: 100vh;
+            background: url('https://source.unsplash.com/1600x900/?architecture,modern') center/cover fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .btn {
+            background: goldenrod;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #444;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-body {
+            padding: 1rem;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="BENLEMLIH%20LOGO%20no%20background.png" alt="Benlemlih Group Logo"></div>
+        <nav>
+            <a href="#about">À propos</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projets</a>
+            <a href="#team">Équipe</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Concevoir l’avenir, préserver l’héritage</h1>
+        <p>Cabinet d’architecture innovant basé au Maroc</p>
+        <a href="#projects" class="btn">Nos Projets</a>
+    </section>
+
+    <section id="about">
+        <h2>À propos</h2>
+        <p>Benlemlih Group est une firme d’architecture dédiée à la conception d’espaces innovants, durables et ancrés dans le patrimoine marocain. Notre équipe allie créativité, expertise technique et sensibilité culturelle pour réaliser des projets uniques.</p>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <div class="grid">
+            <div class="card"><div class="card-body"><h3>Conception architecturale</h3><p>Création de bâtiments modernes intégrant des éléments traditionnels marocains.</p></div></div>
+            <div class="card"><div class="card-body"><h3>Urbanisme</h3><p>Planification et aménagement de zones urbaines avec une vision durable.</p></div></div>
+            <div class="card"><div class="card-body"><h3>Aménagement intérieur</h3><p>Espaces harmonieux optimisés pour le confort et l’usage.</p></div></div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projets</h2>
+        <div class="grid">
+            <div class="card"><img src="https://source.unsplash.com/600x400/?building,luxury" alt="Projet 1"><div class="card-body"><h3>Résidentiel Haut Standing</h3><p>Un complexe moderne intégrant des éléments de design marocain.</p></div></div>
+            <div class="card"><img src="https://source.unsplash.com/600x400/?architecture,office" alt="Projet 2"><div class="card-body"><h3>Bâtiment Public</h3><p>Un centre culturel conçu pour favoriser les échanges et la créativité.</p></div></div>
+        </div>
+    </section>
+
+    <section id="team">
+        <h2>Notre Équipe</h2>
+        <p><strong>BENLEMLIH M JASSIM</strong> – Principal Architect (DEA/AIA), Principal Construction Manager, Professeur d’Architecture à l’Université Euromed. Membre de l’American Institute of Architects et du Conseil National de l’Ordre des Architectes du Maroc. Certifié LEED.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email : <a href="mailto:Jassim@Benlemlih.com">Jassim@Benlemlih.com</a> | Téléphone : +212.661.13.94.88 / +212.535.94.35.32</p>
+        <p>Adresse : 14 Av Imam Ali, Résidence Mehdi N2, Fès, Maroc</p>
+        <p>Site Web : <a href="https://www.Benlemlihgroup.com" target="_blank">www.Benlemlihgroup.com</a></p>
+    </section>
+
+    <footer>
+        &copy; 2025 Benlemlih Group - Tous droits réservés. | Architecture - Urbanisme - Construction
+    </footer>
+</body>
+</html>
